@@ -1,0 +1,15 @@
+encryptionsalt: v1:1EROklPalNA=:v1:DduHPSYMFlwpc4Eg:wlUtMP40hWbcb/f44itSkbSFFHxwFg==
+
+config:
+  salt-home:new_minion_name: vm-ubuntu-ladyguica-04
+  salt-home:master_host: 192.168.1.20
+  salt-home:salt_minion_host: ladyguica 
+  salt-home:grains:
+   roles: 
+    - incus-container
+    - executor 
+   environment: production
+   datacenter: scarlos 
+
+
+

@@ -1,0 +1,11 @@
+name: salt-home
+description: This project is for manager container and vms in raspberry pi on chalkan3 home cloud
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python
